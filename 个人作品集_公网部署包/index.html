@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>韩磊｜自动化与上位机工程师 · AI 自动化导入作品集</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M16 42L28 20l10 16 10-12' fill='none' stroke='%23fef3c7' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='48' cy='24' r='4' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/workbench.css">
+</head>
+<body>
+  <div class="shell">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="作品集目录">
+      <div class="sidebar-head">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>韩磊 · 工程作品集</span>
+        </div>
+        <div class="brand-sub">2014–2026 · 自动化与上位机</div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group">
+          <div class="nav-group-label">概览</div>
+          <a class="nav-item active" href="#about" data-panel="about" data-title="个人概览与履历">
+            <span class="nav-num">00</span><span>个人概览与履历</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-label">代表项目（01–08）</div>
+          <a class="nav-item" href="#p1" data-panel="p1" data-title="01 转子自动点胶与 AI 重构">
+            <span class="nav-num">01</span><span>转子自动点胶与 AI 重构</span>
+          </a>
+          <a class="nav-item" href="#p2" data-panel="p2" data-title="02 100 kHz 推力与声振测试">
+            <span class="nav-num">02</span><span>100 kHz 推力与声振测试</span>
+          </a>
+          <a class="nav-item" href="#p3" data-panel="p3" data-title="03 定子三相 LCR 与硬件 SDK">
+            <span class="nav-num">03</span><span>定子三相 LCR 与硬件 SDK</span>
+          </a>
+          <a class="nav-item" href="#p4" data-panel="p4" data-title="04 纯 Java 工业温湿度 IoT">
+            <span class="nav-num">04</span><span>纯 Java 工业温湿度 IoT</span>
+          </a>
+          <a class="nav-item" href="#p5" data-panel="p5" data-title="05 产线视觉 + MES 功能台">
+            <span class="nav-num">05</span><span>产线视觉 + MES 功能台</span>
+          </a>
+          <a class="nav-item" href="#p6" data-panel="p6" data-title="06 CNC 三轴电芯自动扫测">
+            <span class="nav-num">06</span><span>CNC 三轴电芯自动扫测</span>
+          </a>
+          <a class="nav-item" href="#p7" data-panel="p7" data-title="07 伺服闭环壳体力学工装">
+            <span class="nav-num">07</span><span>伺服闭环壳体力学工装</span>
+          </a>
+          <a class="nav-item" href="#p8" data-panel="p8" data-title="08 气密水压与 MicroPython">
+            <span class="nav-num">08</span><span>气密水压与 MicroPython</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-label">工程附录</div>
+          <a class="nav-item" href="#archive" data-panel="archive" data-title="软件工程分类索引">
+            <span class="nav-num">库</span><span>软件工程分类索引</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="sidebar-foot">
+        <span>公网脱敏展示版</span>
+        <button class="theme-btn" id="themeToggle" type="button">深色视图</button>
+      </div>
+    </aside>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Right Stage -->
+    <div class="stage-wrap">
+      <div class="mobile-bar">
+        <button class="menu-btn" id="menuBtn" type="button">目录</button>
+        <span class="mobile-title" id="mobileTitle">个人概览与履历</span>
+      </div>
+
+      <main class="stage">
+        <!-- Panel 00: About & Experience -->
+        <section class="panel active" id="about">
+          <div class="meta-line">2014 — 2026 · 天津 · 测控技术与仪器仪表（本科）</div>
+          <h1>韩磊 · 自动化与上位机工程师 / AI 自动化导入</h1>
+          <p class="lead">
+            12 年非标自动化与测控研发经验，具备<strong>弱电设计、电控柜与安全回路、PLC / 伺服 / 威纶通 HMI 编程到多语言上位机开发</strong>的全链路独立交付能力。兼具传统工业组态深度与前沿 <strong>AI 自动化导入</strong>实战经验，擅长重构遗留架构、消除商业中间件依赖并构建标准化测试与知识库体系。
+          </p>
+
+          <div class="kpi-strip">
+            <div class="kpi-cell">
+              <div class="kpi-val">12 年</div>
+              <div class="kpi-label">自动化与测控沉淀</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">80+ 套</div>
+              <div class="kpi-label">独立主导设备交付</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">20%–50%</div>
+              <div class="kpi-label">产线综合效率提升</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">7 大领域</div>
+              <div class="kpi-label">自动化与测控覆盖方向</div>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>工作经历与教育背景</h2>
+            <div class="timeline-list">
+              <div class="tl-item current">
+                <div class="tl-head">
+                  <span class="tl-title">深之蓝（天津）水下智能科技有限公司 · 自动化与上位机工程师</span>
+                  <span class="tl-date">2019.08 — 至今</span>
+                </div>
+                <ul class="clean-list">
+                  <li>独立主导产线专机与测试台架的弱电设计、电控柜与安全回路搭建、PLC / 伺服 / 威纶通 HMI 编程及上位机研发，累计交付 <strong>80+ 套</strong>，提升产线效率 <strong>20%–50%</strong>。</li>
+                  <li>导入 AI 辅助软件开发体系，推动装配点胶、100 kHz 声振、LCR 电桥与物联网监控等核心系统向现代 Python / C++ / 纯 Java 工程演进。</li>
+                </ul>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-head">
+                  <span class="tl-title">天津市天楚科技有限公司 · 测试工程师</span>
+                  <span class="tl-date">2017.11 — 2019.08</span>
+                </div>
+                <ul class="clean-list">
+                  <li>负责产品测试计划、测试方案与报告编写，参与制定产品测试标准；独立开发产品测试软件与配套工装，并承担试验室日常管理与设备维护。</li>
+                </ul>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-head">
+                  <span class="tl-title">天津市太阳精仪科技有限公司 · 电子工程师</span>
+                  <span class="tl-date">2014.05 — 2017.11</span>
+                </div>
+                <ul class="clean-list">
+                  <li>负责单片机嵌入式程序编写与联调、电路图纸维护调整，以及产品失效分析与硬件故障定位排查。</li>
+                </ul>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-head">
+                  <span class="tl-title">天津理工大学 · 测控技术与仪器仪表专业 · 本科</span>
+                  <span class="tl-date">2010.09 — 2014.07</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>四维技术能力矩阵</h2>
+            <div class="skill-grid">
+              <div class="skill-cell">
+                <h3>电气与自动控制</h3>
+                <p>电控柜布局、安全回路与 BOM 选型；三菱 FX3U、汇川/信捷伺服、GRBL CNC、威纶通 HMI。</p>
+              </div>
+              <div class="skill-cell">
+                <h3>上位机与软件架构</h3>
+                <p>LabVIEW 2017/2020、Python（PySide6 / PyQt5 / PyQt6 / Flask）、C++ 信号核心、零框架纯 Java（TCP/SSE）、SQLite。</p>
+              </div>
+              <div class="skill-cell">
+                <h3>工业总线与精密测控</h3>
+                <p>三菱编程口直连、OPC DA、Modbus RTU、RS232/485/VISA、HTTP MES；100 kHz DAQ、NI Vision、LCR 电桥、MicroPython。</p>
+              </div>
+              <div class="skill-cell">
+                <h3>AI 导入与工程交付</h3>
+                <p>AI 辅助遗留系统重构、原厂协议知识库建设、Git、离线模拟与自动化单测、免安装便携打包发布。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>8 大代表项目快速导航（与简历 1:1 对应）</h2>
+            <div class="inv-table-wrap">
+              <table class="inv-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>代表项目名称</th>
+                    <th>核心技术栈</th>
+                    <th>周期</th>
+                    <th>入口</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>01</td>
+                    <td>转子自动点胶产线设备与 AI 现代化重构</td>
+                    <td>三菱 FX3U 双 PLC · Python/PySide6 直连</td>
+                    <td>2022.04–2026.11</td>
+                    <td><a href="#p1">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>02</td>
+                    <td>8 通道 100 kHz 推力与声振高速测试系统</td>
+                    <td>C++ 信号核心 · PyQt5 / Flask · 实拍图</td>
+                    <td>2026.07–2026.11</td>
+                    <td><a href="#p2">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>03</td>
+                    <td>电机定子三相 LCR 自动测试平台与硬件 SDK</td>
+                    <td>PySide6 · TH2817B · 16 路继电器 · 实拍图</td>
+                    <td>2026.10–2026.11</td>
+                    <td><a href="#p3">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>04</td>
+                    <td>跨区域工业温湿度物联网（IoT）监控平台</td>
+                    <td>零框架纯 Java · TCP 网关 · SSE 看板</td>
+                    <td>2026.12</td>
+                    <td><a href="#p4">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>05</td>
+                    <td>产线视觉 + MES 一体化功能测试台</td>
+                    <td>LabVIEW 2020 · NI Vision · HTTP MES</td>
+                    <td>2022.05–2026.10</td>
+                    <td><a href="#p5">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>06</td>
+                    <td>CNC 三轴电芯自动扫测台</td>
+                    <td>GRBL 三轴 CNC · 继电器矩阵 · AT520L</td>
+                    <td>2021.06–2026.03</td>
+                    <td><a href="#p6">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>07</td>
+                    <td>伺服闭环壳体拉拔力与装配力学测试工装</td>
+                    <td>汇川/信捷伺服 · RS485 Modbus · 峰值捕获</td>
+                    <td>2026.03–2026.09</td>
+                    <td><a href="#p7">查看 →</a></td>
+                  </tr>
+                  <tr>
+                    <td>08</td>
+                    <td>软硬全栈气密/百米水压平台与 MicroPython 前端</td>
+                    <td>LabVIEW 队列 · UDP/JSON · MicroPython + PCB</td>
+                    <td>2020.04–2026.10</td>
+                    <td><a href="#p8">查看 →</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-pager">
+            <span></span>
+            <a class="pager-link" href="#p1" style="text-align:right">
+              <span class="pager-dir">开始浏览项目 →</span>
+              <span class="pager-name">01 转子自动点胶产线设备与 AI 现代化重构</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 01 -->
+        <section class="panel" id="p1">
+          <div class="meta-line">代表项目 01 · 2022.04 — 2026.11</div>
+          <h1>转子自动点胶产线设备与 AI 现代化重构</h1>
+          <p class="lead">
+            独立完成从弱电控制柜、安全回路、双三菱 FX3U PLC 协同到 LabVIEW 上位机落地的整线研发，并在 2026 年通过 AI 辅助重构为 Python / PySide6 串口直连架构，彻底移除商业 OPC 中间件依赖。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>电气控制：</strong>电控柜布局 · 安全回路 · 双 FX3U PLC</span>
+            <span><strong>软件演进：</strong>LabVIEW 2020 OPC → Python / PySide6 直连</span>
+            <span><strong>传感闭环：</strong>5 路 Modbus 称重防呆</span>
+          </div>
+
+          <div class="block">
+            <h2>背景与核心痛点</h2>
+            <ul class="clean-list">
+              <li><strong>手工涂胶工艺瓶颈</strong>：电机转子规格多样，人工点胶节拍慢、涂胶量一致性差，且缺少称重校验与胶桶余量预警。</li>
+              <li><strong>传统上位机维护痛点</strong>：早期基于商业工业组态软件 + KEPServerEX（OPC DA），存在授权绑定、点位变更需改代码重编译、脱离产线硬件无法离线测试等制约。</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h2>双代架构演进对照（v1 传统组态 → v2 现代工程）</h2>
+            <div class="compare-table">
+              <div class="compare-pane">
+                <h3>v1：LabVIEW 2020 + KEPServerEX</h3>
+                <ul class="clean-list">
+                  <li>独立设计电气控制柜、急停互锁安全回路与双三菱 FX3U PLC（三轴脉冲点胶 + 送料步进）协同梯形图。</li>
+                  <li>将旧版变量库重构为 10ms 响应库，集成 5 路称重闭环，实现自动找正、二重称重防呆与多机型弯针点胶。</li>
+                </ul>
+              </div>
+              <div class="compare-pane new">
+                <h3>v2：Python / PySide6（AI 重构 v1.3.1）</h3>
+                <ul class="clean-list">
+                  <li>采用三菱 FX 编程口协议通过双串口直连两台 FX3U，彻底消除 KEPServerEX 中间件授权与部署复杂度。</li>
+                  <li>坐标点位外置配置，支持现场三轴实时在线示教；补齐离线仿真测试、unittest 单测与协议规范手册。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>系统拓扑与硬件安全边界</h2>
+            <div class="diagram-box">
+              <svg viewBox="0 0 700 112" aria-label="转子自动点胶控制架构">
+                <rect class="d-accent" x="8" y="14" width="184" height="84" rx="6"/>
+                <text class="d-title" x="20" y="36">PySide6 控制中心 (v1.3.1)</text>
+                <text class="d-sub" x="20" y="54">三轴点位在线示教 + 自动流程</text>
+                <text class="d-sub" x="20" y="70">FX 编程口直连 (双串口去 OPC)</text>
+                <text class="d-sub" x="20" y="86">离线仿真 &amp; unittest 单元测试</text>
+                <path class="d-line" d="M192 38 L246 30"/>
+                <path class="d-line" d="M192 72 L246 80"/>
+                <rect class="d-node" x="246" y="10" width="184" height="40" rx="6"/>
+                <text class="d-title" x="258" y="29">三菱 FX3U PLC1（主轴）</text>
+                <text class="d-sub" x="258" y="43">三轴脉冲点胶 · 自复位与安全互锁</text>
+                <rect class="d-node" x="246" y="60" width="184" height="40" rx="6"/>
+                <text class="d-title" x="258" y="79">三菱 FX3U PLC2（供料）</text>
+                <text class="d-sub" x="258" y="93">送料盘步进移载与上下料协同</text>
+                <path class="d-line" d="M430 55 L476 55"/>
+                <rect class="d-node" x="476" y="14" width="216" height="84" rx="6"/>
+                <text class="d-title" x="488" y="36">硬件安全回路与称重闭环</text>
+                <text class="d-sub" x="488" y="54">急停双回路 / 硬限位 / 梯形图互锁</text>
+                <text class="d-sub" x="488" y="70">5 路 Modbus 称重二重防呆</text>
+                <text class="d-sub" x="488" y="86">多规格弯针点胶柔性换型</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#about">
+              <span class="pager-dir">← 上一项</span>
+              <span class="pager-name">个人概览与履历</span>
+            </a>
+            <a class="pager-link" href="#p2" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">02 100 kHz 推力与声振测试</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 02 -->
+        <section class="panel" id="p2">
+          <div class="meta-line">代表项目 02 · 2026.07 — 2026.11</div>
+          <h1>8 通道 100 kHz 推力与声振高速测试系统</h1>
+          <p class="lead">
+            面向双动力产品出厂检验的高频信号采集与自动化判定平台：以 C++ 高性能频谱运算核突破高频采样瓶颈，完成从 Flask 浏览器看板向 PyQt5 自绘高刷桌面终端的演进。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>高速采集：</strong>8 通道 100 kHz（±15V）同步 DAQ</span>
+            <span><strong>核心技术：</strong>C++ 频谱核 · PyQt5 QPainter · Flask</span>
+            <span><strong>控制与追溯：</strong>Modbus 继电器 · SQLite</span>
+          </div>
+
+          <div class="block">
+            <h2>工程难点与实现方案</h2>
+            <ul class="clean-list">
+              <li><strong>C++ 高性能信号运算核</strong>：面对 8 通道 100 kHz 持续同步采样吞吐压力，用 C++ 实现实时信号处理核，在线计算双路电机振动 RMS 有效值、基波 FFT 转速与正反转方向。</li>
+              <li><strong>双架构演进与自绘波形</strong>：早期落地 Flask Web 看板快速验证工艺，随后升级为零浏览器依赖的 PyQt5 桌面终端，通过自绘图形保持多通道实时波形高帧率响应。</li>
+              <li><strong>产线全自动闭环</strong>：联动 Modbus RTU 继电器完成自动测试时序切换，支持用户自定义判定阈值、PASS/FAIL 语音与声光提示及 SQLite 历史数据追溯导出。</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h2>系统界面与频谱实拍截图（点击可放大）</h2>
+            <div class="gallery">
+              <div class="shot" data-cap="PyQt5 双电机波形与 RMS / 转速实时判定主界面">
+                <img src="./assets/mix_ui_layout.png" alt="PyQt5 测试主界面">
+                <div class="shot-cap">PyQt5 双电机波形与 RMS/转速判定界面</div>
+              </div>
+              <div class="shot" data-cap="100 kHz 同步采集基波 FFT 频谱分析图">
+                <img src="./assets/mix_spectrum.png" alt="100 kHz 基波 FFT 频谱">
+                <div class="shot-cap">100 kHz 采集基波 FFT 频谱分析</div>
+              </div>
+              <div class="shot" data-cap="多通道高频信号特征细节波形（1）">
+                <img src="./assets/mix_detail_0.png" alt="多通道高频细节波形 1">
+                <div class="shot-cap">多通道信号细节波形（1）</div>
+              </div>
+              <div class="shot" data-cap="多通道高频信号特征细节波形（2）">
+                <img src="./assets/mix_detail_1.png" alt="多通道高频细节波形 2">
+                <div class="shot-cap">多通道信号细节波形（2）</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p1">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">01 转子自动点胶与 AI 重构</span>
+            </a>
+            <a class="pager-link" href="#p3" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">03 定子三相 LCR 与硬件 SDK</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 03 -->
+        <section class="panel" id="p3">
+          <div class="meta-line">代表项目 03 · 2026.10 — 2026.11</div>
+          <h1>电机定子三相 LCR 自动测试平台与硬件 SDK</h1>
+          <p class="lead">
+            面向电机定子 U / V / W 三相交流等效电阻与电感自动化测量的专用平台：抽离独立仪器驱动 SDK，构建原厂协议图文知识库并实现产线免安装绿色打包交付。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>核心仪表：</strong>TH2817B LCR 电桥（RS232）</span>
+            <span><strong>切换矩阵：</strong>16 路 Modbus RTU 继电器</span>
+            <span><strong>软件工程：</strong>Python / PySide6 · pytest · 便携包</span>
+          </div>
+
+          <div class="block">
+            <h2>核心设计与交付亮点</h2>
+            <ul class="clean-list">
+              <li><strong>独立硬件通讯 SDK</strong>：将电桥串口命令与 16 路继电器矩阵封装为独立可复用 Python SDK，支持串口设备自动识别探测。</li>
+              <li><strong>互斥切换与故障安全保护</strong>：按 U(1–4) → V(5–8) → W(9–12) 顺序自动互斥切换与均值采样；任何停止操作、通信异常或窗口退出均强制触发全继电器断开保护。</li>
+              <li><strong>协议知识库与无设备模拟</strong>：依据原厂手册建立 34 页协议图谱知识库，内置无硬件模拟演示模式与 pytest 协议单测，一键打包为免 Python 环境绿色程序。</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h2>软件运行界面实拍（无硬件模拟模式 · 点击放大）</h2>
+            <div class="gallery single">
+              <div class="shot" data-cap="定子 U / V / W 三相串联等效电阻与电感自动测试及结果导出界面">
+                <img src="./assets/stator_results.png" alt="定子三相 LCR 自动测试平台界面">
+                <div class="shot-cap">U / V / W 三相串联等效电阻与电感自动测试及结果导出界面</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p2">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">02 100 kHz 推力与声振测试</span>
+            </a>
+            <a class="pager-link" href="#p4" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">04 纯 Java 工业温湿度 IoT</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 04 -->
+        <section class="panel" id="p4">
+          <div class="meta-line">代表项目 04 · 2026.12</div>
+          <h1>跨区域工业温湿度物联网（IoT）监控平台</h1>
+          <p class="lead">
+            不引入 Spring 等重型外部框架，使用零框架纯 Java 从零构建多站点传感器 TCP 并发采集网关、远程校时补传、实时告警权限引擎与 SSE 网页监控看板。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>技术栈：</strong>零框架纯 Java（原生 Socket / HTTP Server）</span>
+            <span><strong>实时推送：</strong>Server-Sent Events (SSE)</span>
+            <span><strong>运维组网：</strong>frp 内网穿透 · CSV / JSONL</span>
+          </div>
+
+          <div class="block">
+            <h2>系统架构拓扑</h2>
+            <div class="diagram-box">
+              <svg viewBox="0 0 640 108" aria-label="纯 Java 温湿度物联网监控架构">
+                <rect class="d-node" x="8" y="14" width="146" height="80" rx="6"/>
+                <text class="d-title" x="20" y="36">多站点传感节点</text>
+                <text class="d-sub" x="20" y="54">工业 TCP 2.0 协议终端</text>
+                <text class="d-sub" x="20" y="70">frp 内网穿透安全接入</text>
+                <path class="d-line" d="M154 54 L195 54"/>
+                <rect class="d-accent" x="195" y="10" width="225" height="88" rx="6"/>
+                <text class="d-title" x="208" y="32">纯 Java 核心平台（零框架）</text>
+                <text class="d-sub" x="208" y="49">TCP 并发采集 / 校时 / 离线补传</text>
+                <text class="d-sub" x="208" y="65">阈值告警引擎 + 分级权限鉴权</text>
+                <text class="d-sub" x="208" y="81">CSV &amp; JSONL 滚动持久化存储</text>
+                <path class="d-line" d="M420 54 L462 54"/>
+                <rect class="d-node" x="462" y="14" width="170" height="80" rx="6"/>
+                <text class="d-title" x="474" y="36">实时监控双终端</text>
+                <text class="d-sub" x="474" y="54">内置 WebServer (SSE 推送)</text>
+                <text class="d-sub" x="474" y="70">网页看板 + 本地采集控制台</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>工程设计亮点</h2>
+            <ul class="clean-list">
+              <li><strong>零重型依赖高可靠部署</strong>：全部底层通讯与 Web 服务基于标准 JDK 实现，极低内存占用，适合工业边缘主机长时间无人值守运行。</li>
+              <li><strong>校时与断线数据零丢失</strong>：支持批量下发设备对时指令、断线恢复后主动召唤设备端离线缓存数据补传，并做 CSV / JSONL 滚动归档。</li>
+              <li><strong>SSE 实时看板与多终端配合</strong>：网页看板实时刷新多路温湿度与超限告警，同时配套本地控制台程序兼顾无浏览器内网现场巡检。</li>
+            </ul>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p3">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">03 定子三相 LCR 与硬件 SDK</span>
+            </a>
+            <a class="pager-link" href="#p5" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">05 产线视觉 + MES 功能台</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 05 -->
+        <section class="panel" id="p5">
+          <div class="meta-line">代表项目 05 · 2022.05 — 2026.10</div>
+          <h1>产线视觉 + MES 一体化功能测试台</h1>
+          <p class="lead">
+            集工业相机视觉采集、程控电源多档供电、继电器开关切换、高稳态转速采集及 HTTP / JSON MES 实时防呆追溯于一体的产线综合功能测试工站。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>视觉模块：</strong>NI Vision / IMAQdx</span>
+            <span><strong>测试仪器：</strong>程控直流电源 · 多档继电器 · 转速采集</span>
+            <span><strong>企业对接：</strong>HTTP / JSON MES</span>
+          </div>
+
+          <div class="block">
+            <h2>系统架构与工艺流</h2>
+            <div class="diagram-box">
+              <svg viewBox="0 0 660 110" aria-label="视觉与 MES 测试台架构">
+                <rect class="d-node" x="8" y="14" width="175" height="82" rx="6"/>
+                <text class="d-title" x="20" y="36">多源硬件测量矩阵</text>
+                <text class="d-sub" x="20" y="54">NI Vision / IMAQdx 视觉</text>
+                <text class="d-sub" x="20" y="70">程控电源 + 多档继电器</text>
+                <text class="d-sub" x="20" y="86">高稳态电调/电机转速采集</text>
+                <path class="d-line" d="M183 55 L230 55"/>
+                <rect class="d-accent" x="230" y="10" width="205" height="90" rx="6"/>
+                <text class="d-title" x="242" y="33">LabVIEW 2020 测控平台</text>
+                <text class="d-sub" x="242" y="51">多机型 INI 配置动态阈值加载</text>
+                <text class="d-sub" x="242" y="68">自动工序节拍 + 声光判定</text>
+                <text class="d-sub" x="242" y="85">异常返修“手动补录模式”</text>
+                <path class="d-line" d="M435 55 L480 55"/>
+                <rect class="d-node" x="480" y="14" width="172" height="82" rx="6"/>
+                <text class="d-title" x="492" y="36">企业 MES 质量追溯</text>
+                <text class="d-sub" x="492" y="54">LabVIEWHTTPClient 通信</text>
+                <text class="d-sub" x="492" y="70">JSONtext 序列化封装</text>
+                <text class="d-sub" x="492" y="86">过站校验 + 全项结果入库</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>工程实施细节</h2>
+            <ul class="clean-list">
+              <li><strong>一次装夹完成全项检定</strong>：通过统一测试序列依次驱动工业相机采图判定、程控电源多工况供电切换与电机稳态转速测读，消除多工位转运误差。</li>
+              <li><strong>外部配置动态加载阈值</strong>：新机型上线或工艺窗口调整时仅需维护配置文件，无需修改上位机源码。</li>
+              <li><strong>MES 实时防呆与返修补偿</strong>：通过复用级 HTTP/JSON 接口实现过站校验与全项结果入库，并贴合产线实情内置异常返修“手动补录模式”。</li>
+            </ul>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p4">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">04 纯 Java 工业温湿度 IoT</span>
+            </a>
+            <a class="pager-link" href="#p6" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">06 CNC 三轴电芯自动扫测</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 06 -->
+        <section class="panel" id="p6">
+          <div class="meta-line">代表项目 06 · 2021.06 — 2026.03</div>
+          <h1>CNC 三轴电芯自动扫测台</h1>
+          <p class="lead">
+            面向产线电芯与电池 Pack 电压内阻测试的自动化运动扫测平台：结合 GRBL 三轴定位模组、多路继电器切换矩阵与 AT520L/AT527L 精密内阻仪，实现全自动探压与条码追溯。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>运动控制：</strong>GRBL 三轴 CNC 定位模组</span>
+            <span><strong>测控仪器：</strong>AT520L / AT527L 精密内阻仪 · 多路继电器矩阵</span>
+            <span><strong>产线交付：</strong>13 套 Build 规范 · 扫码日报</span>
+          </div>
+
+          <div class="block">
+            <h2>核心设计与实施成效</h2>
+            <ul class="clean-list">
+              <li><strong>阵列坐标自动定位探压</strong>：上位机解析不同电池托盘阵列配方，控制 GRBL 三轴平台自动走位并执行 Z 轴探针精准下压。</li>
+              <li><strong>多规格 Pack 切换测量</strong>：同步控制多路继电器切换矩阵与精密内阻仪通信，自动完成电芯开路电压（OCV）与交流内阻（ACR）采样及合格窗口分选。</li>
+              <li><strong>产线追溯与规范沉淀</strong>：集成产线条码扫描绑定与 Excel 测试日报自动生成，累计沉淀 13 套产线 Build 构建规范，彻底替代人工手持表笔逐点测量。</li>
+            </ul>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p5">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">05 产线视觉 + MES 功能台</span>
+            </a>
+            <a class="pager-link" href="#p7" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">07 伺服闭环壳体力学工装</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 07 -->
+        <section class="panel" id="p7">
+          <div class="meta-line">代表项目 07 · 2026.03 — 2026.09</div>
+          <h1>伺服闭环壳体拉拔力与装配力学测试工装</h1>
+          <p class="lead">
+            基于汇川 / 信捷伺服与 Modbus RTU（RS485）构建的结构力学试验台架：实现定速位移、定距保载、实时力-位移曲线监测及峰值破坏力自动捕获判定。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>执行驱动：</strong>汇川 / 信捷伺服（RS485 Modbus RTU）</span>
+            <span><strong>力学传感：</strong>精密拉压力传感器</span>
+            <span><strong>软件平台：</strong>LabVIEW 2020 上位机与安装包</span>
+          </div>
+
+          <div class="block">
+            <h2>核心设计与实施成效</h2>
+            <ul class="clean-list">
+              <li><strong>高精度伺服运动闭环</strong>：通过 RS485 Modbus 总线实时下发目标速度、位移行程、力值限幅保护及回零指令，确保每批次壳体拉拔与压装实验加载速率高度一致。</li>
+              <li><strong>峰值捕捉与曲线分析</strong>：上位机高速轮询拉压力传感器数值，实时绘制拉力变化波形，自动抓取最大拉脱力/破坏峰值并与设定工艺上下限比对判定。</li>
+              <li><strong>防呆归档交付</strong>：配套单机安装程序与测试记录导出功能，支撑研发型式试验与产线抽检快速定量评价。</li>
+            </ul>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p6">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">06 CNC 三轴电芯自动扫测</span>
+            </a>
+            <a class="pager-link" href="#p8" style="text-align:right">
+              <span class="pager-dir">下一项目 →</span>
+              <span class="pager-name">08 气密水压与 MicroPython</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 08 -->
+        <section class="panel" id="p8">
+          <div class="meta-line">代表项目 08 · 2020.04 — 2026.10</div>
+          <h1>软硬全栈气密 / 百米水压测试平台与 MicroPython 采集前端</h1>
+          <p class="lead">
+            面向水下装备核心耐压防线的平台化测试集群：在单套 LabVIEW 架构下持续演进 16 个产线 Build 规范，并打通 Altium PCB 硬件设计到 MicroPython 嵌入式采集固件的软硬全栈闭环。
+          </p>
+
+          <div class="spec-row">
+            <span><strong>上位机架构：</strong>LabVIEW 队列消息 · 39 VIs · 16 Build 规范</span>
+            <span><strong>通信协议：</strong>UDP + JSON 遥测 · 串口气阀矩阵</span>
+            <span><strong>硬件前端：</strong>MicroPython (MS5837/ADC/INA226/OLED) · Altium PCB</span>
+          </div>
+
+          <div class="block">
+            <h2>软硬全栈协同架构</h2>
+            <div class="diagram-box">
+              <svg viewBox="0 0 660 110" aria-label="气密水压与嵌入式全栈架构">
+                <rect class="d-node" x="8" y="12" width="200" height="86" rx="6"/>
+                <text class="d-title" x="20" y="34">嵌入式采集前端 + PCB</text>
+                <text class="d-sub" x="20" y="52">MicroPython 固件 · MS5837 水深</text>
+                <text class="d-sub" x="20" y="68">16位 ADC + INA226 功耗监测</text>
+                <text class="d-sub" x="20" y="84">中文 OLED 屏显 + Altium PCB</text>
+                <path class="d-line" d="M208 55 L258 55"/>
+                <rect class="d-accent" x="258" y="10" width="205" height="90" rx="6"/>
+                <text class="d-title" x="270" y="33">LabVIEW 队列消息架构</text>
+                <text class="d-sub" x="270" y="51">UDP + JSON 双向遥测指令</text>
+                <text class="d-sub" x="270" y="68">双阶段保压(预检+主检)判定</text>
+                <text class="d-sub" x="270" y="85">39 VIs · 16 产线 Build 规范</text>
+                <path class="d-line" d="M463 55 L508 55"/>
+                <rect class="d-node" x="508" y="12" width="144" height="86" rx="6"/>
+                <text class="d-title" x="520" y="34">执行装备与离线工具</text>
+                <text class="d-sub" x="520" y="52">一拖二水压罐/继电器盒</text>
+                <text class="d-sub" x="520" y="68">100m 水压循环试验台</text>
+                <text class="d-sub" x="520" y="84">独立压降曲线分析工具</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="block">
+            <h2>工程实施要点</h2>
+            <ul class="clean-list">
+              <li><strong>多代复用平台演进</strong>：沉淀一拖二自动化水压罐、100m（理论）水压循环及壳体/外销内销电池/泳池/泵喷等 16 个产线 Build 规范，并配套独立《双阶段数据分析识别程序》辅助压降曲线回溯。</li>
+              <li><strong>双阶段压降算法</strong>：结合“小气压预检防大漏 + 主气压稳定保压”逻辑，提升批量检测可靠性与检出效率。</li>
+              <li><strong>硬件与固件全栈自研</strong>：独立编写 MicroPython 智能采集前端（MS5837 水深传感、16 位 ADC、INA226 电流功耗、中文 OLED 实时菜单与 UDP JSON 回传）并完成转接板 PCB 制板验证。</li>
+            </ul>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p7">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">07 伺服闭环壳体力学工装</span>
+            </a>
+            <a class="pager-link" href="#archive" style="text-align:right">
+              <span class="pager-dir">工程分类附录 →</span>
+              <span class="pager-name">软件工程分类索引</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel Archive: Single Clean Inventory Table -->
+        <section class="panel" id="archive">
+          <div class="meta-line">ENGINEERING APPENDIX · SOFTWARE CATALOG</div>
+          <h1>软件工程分类索引</h1>
+          <p class="lead">
+            按 7 大业务与技术领域整理已归档的代表性软件工程与测控平台（未计入大量纯电气、PLC/HMI 及非标工装交付项目；所有内部代号与客户信息已脱敏）。
+          </p>
+
+          <div class="filter-bar" id="archiveFilter">
+            <button class="filter-btn active" data-filter="all" type="button">全部领域</button>
+            <button class="filter-btn" data-filter="modern" type="button">现代重构与多语言</button>
+            <button class="filter-btn" data-filter="pressure" type="button">气密 / 水压 / 深度</button>
+            <button class="filter-btn" data-filter="thrust" type="button">动力 / 推力 / 续航</button>
+            <button class="filter-btn" data-filter="battery" type="button">电池与力学</button>
+            <button class="filter-btn" data-filter="ate" type="button">产线自动化与烧录</button>
+            <button class="filter-btn" data-filter="acoustic" type="button">声学 / 振动 / 温度</button>
+            <button class="filter-btn" data-filter="infra" type="button">信息化与复用库</button>
+          </div>
+
+          <div class="inv-table-wrap">
+            <table class="inv-table" id="invTable">
+              <thead>
+                <tr>
+                  <th>业务 / 技术领域</th>
+                  <th>代表系统与核心内容（已脱敏）</th>
+                  <th>关键技术栈</th>
+                  <th>关联详解</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-cat="modern">
+                  <td><strong>现代重构与多语言新研</strong><br><span style="color:var(--muted);font-size:0.78rem">2026</span></td>
+                  <td>转子点胶控制中心 v1.3.1、8 通道 100 kHz 推力声振平台、定子三相 LCR 与硬件 SDK、D1 推力上位机、零框架纯 Java 温湿度 IoT 平台</td>
+                  <td>Python (PySide6/PyQt5/PyQt6/Flask)、C++、Pure Java、pytest/unittest</td>
+                  <td><a href="#p1">#01</a> · <a href="#p2">#02</a> · <a href="#p3">#03</a> · <a href="#p4">#04</a></td>
+                </tr>
+                <tr data-cat="pressure">
+                  <td><strong>气密 / 水压 / 深度测试</strong></td>
+                  <td>多代气密与 100m 水压循环平台（16 Build 规范）、深度传感器软硬全栈（改进版 &amp; 初代）、一拖二自动化水压罐、气压检测工装</td>
+                  <td>LabVIEW 队列架构、UDP/JSON、MicroPython (MS5837/INA226)、Altium PCB</td>
+                  <td><a href="#p8">#08</a></td>
+                </tr>
+                <tr data-cat="thrust">
+                  <td><strong>动力 / 推力 / 续航测试</strong></td>
+                  <td>多机型模拟电池功耗续航台、Max2/TY65 推力平台（程控电源 + DG1022Z）、船外机推力采集、TINI 续航工装、泵喷电机电流测控</td>
+                  <td>LabVIEW、NI-VISA、Modbus RTU、程控直流电源、信号发生器</td>
+                  <td><a href="#p2">#02</a></td>
+                </tr>
+                <tr data-cat="battery">
+                  <td><strong>电池电芯与力学测试</strong></td>
+                  <td>CNC 三轴电芯电压内阻扫测台（13 Build 规范）、产线电池 Pack 综合检测（接入 MES）、伺服 485 壳体拉拔力工装、AT527L 通信调试</td>
+                  <td>GRBL CNC 三轴、汇川/信捷伺服 485、AT520L/AT527L、HTTP MES</td>
+                  <td><a href="#p6">#06</a> · <a href="#p7">#07</a></td>
+                </tr>
+                <tr data-cat="ate">
+                  <td><strong>产线自动化与烧录 ATE</strong></td>
+                  <td>转子自动点胶机（v1）、视觉 + MES 多档位功能检测台、4 类主控/电调板卡产线烧录矩阵（ESP32）、电子仓检测与按键寿测工装</td>
+                  <td>LabVIEW、三菱双 PLC、威纶通 HMI、KEPServerEX OPC、NI Vision</td>
+                  <td><a href="#p1">#01</a> · <a href="#p5">#05</a></td>
+                </tr>
+                <tr data-cat="acoustic">
+                  <td><strong>声学 / 振动 / 温度采集</strong></td>
+                  <td>NI Finite Measurement 声学噪声分析平台（18 个 CTL 类型定义）、示波器联机振动 FFT 分析、多路热电偶温度巡检工具</td>
+                  <td>LabVIEW 2017/2020、NI-DAQmx、FFT 频谱分析、XML / TDMS</td>
+                  <td><a href="#p2">#02</a></td>
+                </tr>
+                <tr data-cat="infra">
+                  <td><strong>信息化与公共复用库</strong></td>
+                  <td>工厂 MES HTTP/JSON 公共通讯封装库、JRD100 射频码（RFID）读写查重上位机、个人常用 LabVIEW 子程序集（12 个高频基础 VI）</td>
+                  <td>LabVIEWHTTPClient、JSONtext、CRC8/CRC16、UTF-8、Office 报表</td>
+                  <td><a href="#p5">#05</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="panel-pager">
+            <a class="pager-link" href="#p8">
+              <span class="pager-dir">← 上一项目</span>
+              <span class="pager-name">08 气密水压与 MicroPython</span>
+            </a>
+            <a class="pager-link" href="#about" style="text-align:right">
+              <span class="pager-dir">回到起点 →</span>
+              <span class="pager-name">个人概览与履历</span>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="截图放大预览">
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="放大预览">
+      <div class="lightbox-cap" id="lbCap"></div>
+    </div>
+  </div>
+
+  <script src="./assets/workbench.js"></script>
+</body>
+</html>
